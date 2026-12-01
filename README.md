@@ -16,7 +16,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), written in
 
 | Day | Puzzle | Part 1 | Part 2 | Solution |
 | :-: | :----- | :----: | :----: | :------- |
-| 01 | [Day 1](https://adventofcode.com/2026/day/1) | ⭐ | ☆ | [`day01`](src/days/day01/index.ts) |
+| 01 | [Day 1](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | [`day01`](src/days/day01/index.ts) |
 
 <sub>⭐ = solved · ☆ = not yet</sub>
 
