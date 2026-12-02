@@ -43,5 +43,37 @@ export function part1(input: string) {
 }
 
 export function part2(input: string) {
-  return undefined;
+  const letters: string[] = input.trim().split("");
+
+  let appearance = [0, 0, 0, 0, 0, 0];
+
+  let remaining = 0;
+  for (let letter of letters) {
+    if (!isColor(letter)) continue;
+
+    const instance = colors[letter];
+
+    appearance[instance] = (appearance[instance] ?? 0) + 1;
+    remaining++;
+  }
+
+  let position = 0;
+  let count = 0;
+
+  while (remaining > 0) {
+    for (let distance = 6; distance >= 1; distance--) {
+      const next = (position + distance) % 6;
+      const left = appearance[next] ?? 0;
+
+      if (left > 0) {
+        appearance[next] = left - 1;
+        count += distance;
+        position = next;
+        remaining--;
+        break;
+      }
+    }
+  }
+
+  return count;
 }
