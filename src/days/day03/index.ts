@@ -39,5 +39,40 @@ export function part1(input: string) {
 }
 
 export function part2(input: string) {
-  return undefined;
+  const grid = input
+    .trim()
+    .split("\n")
+    .map((line) => Uint8Array.from(line, (cell) => (cell === "#" ? 1 : 0)));
+
+  const trees: { row: number; col: number }[] = [];
+
+  for (const [row, cells] of grid.entries()) {
+    for (let col = 0; col < cells.length; col++) {
+      if (cells[col] === 1) trees.push({ row, col });
+    }
+  }
+
+  let count = 0;
+
+  for (const [index, start] of trees.entries()) {
+    for (let nextIndex = index + 1; nextIndex < trees.length; nextIndex++) {
+      const next = trees[nextIndex];
+      if (next === undefined) break;
+
+      const rowOffset = next.row - start.row;
+      const colOffset = next.col - start.col;
+
+      if (rowOffset > start.col || next.row === grid.length - 1) break;
+      if (colOffset <= 0 || next.row + colOffset >= grid.length) continue;
+
+      if (
+        grid[start.row + colOffset]?.[start.col - rowOffset] === 1 &&
+        grid[next.row + colOffset]?.[next.col - rowOffset] === 1
+      ) {
+        count++;
+      }
+    }
+  }
+
+  return count;
 }
