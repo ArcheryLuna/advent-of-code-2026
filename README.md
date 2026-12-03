@@ -14,12 +14,12 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), written in
 
 ## ⭐ Progress
 
-| Day | Puzzle                                       | Part 1 | Part 2 | Solution                           |
-| :-: | :------------------------------------------- | :----: | :----: | :--------------------------------- |
-| 01  | [Day 1](https://adventofcode.com/2026/day/1) |   ⭐   |   ⭐   | [`day01`](src/days/day01/index.ts) |
-| 02  | [Day 1](https://adventofcode.com/2026/day/2) |   ⭐   |   ⭐   | [`day02`](src/days/day02/index.ts) |
-
-<sub>⭐ = solved · ☆ = not yet</sub>
+|                 Day                  | Puzzle                                       | Part 1 | Part 2 | Solution                           |
+| :----------------------------------: | :------------------------------------------- | :----: | :----: | :--------------------------------- |
+|                  01                  | [Day 1](https://adventofcode.com/2026/day/1) |   ⭐   |   ⭐   | [`day01`](src/days/day01/index.ts) |
+|                  02                  | [Day 1](https://adventofcode.com/2026/day/2) |   ⭐   |   ⭐   | [`day02`](src/days/day02/index.ts) |
+|                  03                  | [Day 1](https://adventofcode.com/2026/day/3) |   ⭐   |   ☆    | [`day03`](src/days/day03/index.ts) |
+| <sub>⭐ = solved · ☆ = not yet</sub> |
 
 ## Getting started
 
